@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Joke Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="nameContainer">
+    <h1>Welcome! 🎉</h1>
+    <p>Please enter your name to continue:</p>
+    <input type="text" id="username" placeholder="Your name">
+    <button id="startBtn">Enter</button>
+  </div>
+
+  <div class="container hidden" id="jokeContainer">
+    <h1 id="welcomeMessage"></h1>
+    
+    <div class="controls">
+      <label for="category">Choose a category:</label>
+      <select id="category">
+        <option value="tech">Tech Jokes</option>
+        <option value="dad">Dad Jokes</option>
+        <option value="student">Student Jokes</option>
+      </select>
+      <button id="jokeBtn">Tell me a joke!</button>
+    </div>
+    
+    <div id="jokeBox">
+      <p id="joke"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
